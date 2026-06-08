@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-Facts/static/css/main.f18f1397.css",
+    "main.js": "/React-Facts/static/js/main.5025a54e.js",
+    "index.html": "/React-Facts/index.html",
+    "main.f18f1397.css.map": "/React-Facts/static/css/main.f18f1397.css.map",
+    "main.5025a54e.js.map": "/React-Facts/static/js/main.5025a54e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f18f1397.css",
+    "static/js/main.5025a54e.js"
+  ]
+}
